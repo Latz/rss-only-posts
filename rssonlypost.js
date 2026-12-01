@@ -6,7 +6,6 @@ const {
 	editPost: { PluginDocumentSettingPanel },
 } = wp;
 const RssOnlyPostSettings = () => {
-	const [ isChecked, setChecked ] = useState( _rssonlypost );
 	const {
 		meta,
 		meta: { _rssonlypost },
@@ -16,6 +15,7 @@ const RssOnlyPostSettings = () => {
 
 	const { editPost } = useDispatch('core/editor');
 
+	const [ isChecked, setChecked ] = useState( _rssonlypost );
 	const [rssOnlyPostData, SetRssOnlyPostData] = useState(_rssonlypost);
 
 	useEffect(() => {
